@@ -27,7 +27,7 @@ function Navbar() {
       </div>
 
       <a
-        href="/Ayush_Resume.pdf"
+        href="/Ayush_Kesharwani_Resume.docx"
         className="resume-btn"
         target="_blank"
         rel="noreferrer"
