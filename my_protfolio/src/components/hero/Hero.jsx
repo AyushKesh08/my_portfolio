@@ -21,7 +21,7 @@ function Hero() {
 
         <div className="hero-buttons">
           <a href="#projects">View Projects</a>
-          <a href="/Ayush_Resume.pdf" target="_blank">Resume</a>
+          <a href="/Ayush_Kesharwani_Resume.docx" target="_blank">Resume</a>
         </div>
 
         <div className="hero-socials">
