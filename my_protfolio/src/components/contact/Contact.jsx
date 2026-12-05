@@ -50,7 +50,7 @@ function Contact() {
             <span>Collaborations</span>
           </div>
 
-          <a href="/Ayush_Resume.pdf" target="_blank" className="contact-resume">
+          <a href="/Ayush_Kesharwani_Resume.docx" target="_blank" className="contact-resume">
             View Resume
           </a>
         </div>
