@@ -44,8 +44,8 @@ function Projects() {
             </div>
 
             <div className="project-links">
-              <a href="https://github.com/AyushKesh08/smart-water-monitoring-system-over-web.git" target="_blank">GitHub</a>
-              {/* <a href="#" target="_blank">Live Demo</a> */}
+              <a href="https://github.com/AyushKesh08/ai-email-reply-generator-backend.git" target="_blank">GitHub</a>
+              <a href="ai-generated-emails-reply.vercel.app" target="_blank">Live Demo</a>
             </div>
 
           </div>
@@ -53,36 +53,38 @@ function Projects() {
         </div>
 
 
-        {/* FakeStore */}
+        {/* Smart Water Monitoring System Over Web */}
 
         <div className="project-card">
 
           <div className="project-image">
             <div className="project-placeholder">
-              FakeStore E-Commerce
+              Smart Water Monitoring System Over Web
             </div>
           </div>
 
           <div className="project-content">
 
-            <h3>FakeStore E-Commerce</h3>
+            <h3>Smart Water Monitoring System Over Web</h3>
 
             <p>
-              A responsive e-commerce frontend built with React
-              featuring product categories, product cards, and
-              interactive user interface.
+              An IoT-based web application that monitors water quality in real time using ESP32 and sensors.
+              The system collects pH, TDS, and temperature readings and sends the data to a Spring Boot backend over Wi-Fi.
+              Users can monitor live water quality parameters through a responsive React dashboard.
             </p>
 
             <div className="project-tech">
-              <span>React</span>
-              <span>JavaScript</span>
-              <span>HTML</span>
-              <span>CSS</span>
+              <span>ESP32</span>
+              <span>IoT Sensors (pH, TDS, DS18B20)</span>
+              <span>Java</span>
+              <span>SpringBoot</span>
+              <span>React.js</span>
+              <span>Rest-API</span>
             </div>
 
             <div className="project-links">
-              <a href="https://github.com/AyushKesh08/FakeStore_E-Commerce.git" target="_blank">GitHub</a>
-              {/* <a href="#" target="_blank">Live Demo</a> */}
+              <a href="https://github.com/AyushKesh08/smart-water-monitoring-system-over-web.git" target="_blank">GitHub</a>
+              <a href="https://smart-water-monitoring-system-nine.vercel.app" target="_blank">Live Demo</a>
             </div>
 
           </div>
