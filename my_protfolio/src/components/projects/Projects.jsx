@@ -45,7 +45,7 @@ function Projects() {
 
             <div className="project-links">
               <a href="https://github.com/AyushKesh08/ai-email-reply-generator-backend.git" target="_blank">GitHub</a>
-              <a href="ai-generated-emails-reply.vercel.app" target="_blank">Live Demo</a>
+              <a href="https://ai-generated-emails-reply.vercel.app" target="_blank">Live Demo</a>
             </div>
 
           </div>
