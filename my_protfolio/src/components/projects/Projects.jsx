@@ -15,36 +15,36 @@ function Projects() {
 
       <div className="projects-container">
 
-        {/* School Management System */}
+        {/* AI Email Reply Generator */}
 
         <div className="project-card">
 
           <div className="project-image">
             <div className="project-placeholder">
-              School Management System
+              AI Email Reply Generator
             </div>
           </div>
 
           <div className="project-content">
 
-            <h3>School Management System</h3>
+            <h3>AI Email Reply Generator</h3>
 
             <p>
-              A web-based school management system with student
-              management, authentication, CRUD operations, image
-              upload, and email verification.
+              An AI-powered web application that generates professional email replies
+              based on the user's email content and selected tone. It helps users save time
+              by automatically creating relevant, well-structured, and context-aware email responses.
             </p>
 
             <div className="project-tech">
               <span>Java</span>
-              <span>Servlet</span>
-              <span>JSP</span>
-              <span>MySQL</span>
-              <span>Tomcat</span>
+              <span>SpringBoot</span>
+              <span>Rest-API</span>
+              <span>GEMINI-API-URL</span>
+              <span>React.js</span>
             </div>
 
             <div className="project-links">
-              <a href="https://github.com/AyushKesh08/School_Management_System.git" target="_blank">GitHub</a>
+              <a href="https://github.com/AyushKesh08/smart-water-monitoring-system-over-web.git" target="_blank">GitHub</a>
               {/* <a href="#" target="_blank">Live Demo</a> */}
             </div>
 
