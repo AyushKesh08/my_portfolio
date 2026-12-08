@@ -2,6 +2,7 @@ import "./Achievements.css";
 import SIH_IMAGE from "../../assets/SIH.jpeg"
 import NASA_IMAGE from "../../assets/Nasa.jpeg"
 import C_IMAGE from "../../assets/C.jpeg"
+import JAVA_Certificate from "../../assets/java-certificate"
 
 function Achievements() {
   return (
@@ -87,7 +88,7 @@ function Achievements() {
 
           <div className="achievement-image">
             <img
-              src="java-certificate"
+              src={JAVA_Certificate}
               alt="Java Certificate"
             />
           </div>
