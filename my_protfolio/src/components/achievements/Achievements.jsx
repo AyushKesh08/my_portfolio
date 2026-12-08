@@ -87,7 +87,7 @@ function Achievements() {
 
           <div className="achievement-image">
             <img
-              src="Java (2).pdf"
+              src="java-certificate"
               alt="Java Certificate"
             />
           </div>
