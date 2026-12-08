@@ -81,6 +81,27 @@ function Achievements() {
           </div>
 
         </div>
+        
+        {/* NPTEL-JAVA */}
+        <div className="achievement-card">
+
+          <div className="achievement-image">
+            <img
+              src={C_IMAGE}
+              alt="Java Certificate"
+            />
+          </div>
+
+          <div className="achievement-content">
+            <h3>Programming in Java</h3>
+
+            <p>
+                Successfully completed the NPTEL Programming in Java course, gaining knowledge of core Java programming concepts,
+                object-oriented programming, classes, objects, inheritance, polymorphism, exception handling, and Java fundamentals.
+            </p>
+          </div>
+
+        </div>
 
       </div>
 
